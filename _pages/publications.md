@@ -32,6 +32,10 @@ Submitted to Mathematics of Operations Research. [(pdf)](https://vmpatil.github.
 Gérard Cornuéjols, Vrishabh Patil, Jiaye Wei <br/>
 Submitted to IPCO 2027. [(pdf)](https://vmpatil.github.io/files/cropped_cube.pdf)
 
+* _The Chvátal Rank of 2 and 3-Dimensional Integer-Free Polyhedra_ <br/> 
+Gérard Cornuéjols, Vrishabh Patil <br/>
+Submitted to Discrete Applied Mathematics. [(pdf)](https://vmpatil.github.io/files/chvatal2d-3d.pdf)
+
 ## Journal Publications
 
 * _Healthcare Applications of 0-1 Neural Networks in Prescriptive Problems with Observational Data_ <br/>
